@@ -1,0 +1,769 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bespoke Interior | Free Luxury Interior Design Website Template</title>
+    <meta name="description"
+        content="A free luxury interior architecture website template in HTML, CSS and vanilla JavaScript. Explore the Bespoke Interior atelier demo, then download it on GitHub.">
+    <link rel="canonical" href="https://jawadiftikhar-dev.github.io/bespoke-interior/">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Bespoke Interior">
+    <meta property="og:url" content="https://jawadiftikhar-dev.github.io/bespoke-interior/">
+    <meta property="og:title" content="Bespoke Interior | Free Luxury Interior Design Website Template">
+    <meta property="og:description"
+        content="A free luxury interior architecture website template in HTML, CSS and vanilla JavaScript. Explore the atelier demo and download it on GitHub.">
+    <meta property="og:image"
+        content="https://jawadiftikhar-dev.github.io/bespoke-interior/assets/images/salon-travertine.webp">
+    <meta property="og:image:alt" content="A minimalist luxury living room in warm stone and natural light.">
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Bespoke Interior | Free Luxury Interior Design Website Template">
+    <meta name="twitter:description"
+        content="A free luxury interior design website template in HTML, CSS and vanilla JavaScript.">
+    <meta name="twitter:image"
+        content="https://jawadiftikhar-dev.github.io/bespoke-interior/assets/images/salon-travertine.webp">
+
+    <!-- Theme -->
+    <meta name="theme-color" content="#040406">
+    <meta name="color-scheme" content="dark">
+
+    <!-- Preconnect Visual Assets -->
+
+    <!-- Icons & Manifest -->
+    <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg">
+    <link rel="manifest" href="./site.webmanifest">
+
+    <noscript>
+        <style>
+            .team-card, .pricing-card, .testi-card, .faq-item,
+            .banner-overline, .banner-title, .banner-sub, .anim-fade-up {
+                opacity: 1 !important;
+                transform: none !important;
+            }
+        </style>
+    </noscript>
+
+    <!-- Structured Data: Professional Service -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ProfessionalService",
+      "name": "Bespoke Interior Architecture",
+      "image": "./assets/images/salon-travertine.webp",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "14 Rue de la Lumière",
+        "addressLocality": "Paris",
+        "postalCode": "75008",
+        "addressCountry": "FR"
+      },
+      "telephone": "+33142000000",
+      "url": "https://jawadiftikhar-dev.github.io/bespoke-interior",
+      "priceRange": "$$$$",
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday"
+        ],
+        "opens": "09:00",
+        "closes": "18:30"
+      }
+    }
+    </script>
+
+    <!-- ══════════════════════════════════════════════════════════════
+     STYLE CSS
+     ══════════════════════════════════════════════════════════════ -->
+
+    <link rel="stylesheet" href="./styles/design-system.css">
+    <link rel="stylesheet" href="./styles/assessibility.css">
+    <link rel="stylesheet" href="./styles/global.css">
+    <link rel="stylesheet" href="./styles/main.css">
+    <link rel="stylesheet" href="./styles/reveals.css">
+    <link rel="stylesheet" href="./styles/responsive.css">
+    <link rel="stylesheet" href="./styles/site.css">
+
+
+</head>
+
+<body data-page="home">
+
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <!-- MAGNETIC CURSOR -->
+    <div class="cursor-ring" id="cursorRing" aria-hidden="true"></div>
+    <div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+
+    <div class="ambient-grid" aria-hidden="true"></div>
+    <div class="ambient-grain" aria-hidden="true"></div>
+    <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+    <header class="site-header">
+        <div class="sh-inner">
+            <a class="sh-brand" href="./index.html">Bespoke Interior <span class="sh-copy">©2026</span></a>
+            <nav class="sh-nav" id="primaryNav" aria-label="Primary">
+                <a href="./about.html" data-nav="about">Atelier</a>
+                <a href="./services.html" data-nav="services">Services</a>
+                <a href="./projects.html" data-nav="projects">Projects</a>
+                <a href="./journal.html" data-nav="journal">Journal</a>
+                <a href="./team.html" data-nav="team">Team</a>
+                <a href="./contact.html" data-nav="contact">Contact</a>
+                <a href="https://github.com/jawadiftikhar-dev/bespoke-interior" target="_blank" rel="noopener noreferrer" class="sh-download">Download</a>
+            </nav>
+            <div class="sh-actions">
+                <a class="sh-cta" href="./contact.html">Begin Enquiry</a>
+                <button class="sh-toggle" id="navToggle" type="button" aria-expanded="false"
+                    aria-controls="primaryNav" aria-label="Open menu">
+                    <span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main id="main" class="main-section">
+        <!-- HUD NAV -->
+        <nav class="hud-nav" id="hudNav" aria-label="Quick Section Navigation">
+            <a href="#about" class="hud-dot" aria-label="01 About Us">
+                <div class="pip"></div>
+                <span class="hud-label">01 About Us</span>
+            </a>
+            <a href="#services" class="hud-dot" aria-label="02 Services">
+                <div class="pip"></div>
+                <span class="hud-label">02 Services</span>
+            </a>
+            <a href="#showcase" class="hud-dot" aria-label="03 Showcase">
+                <div class="pip"></div>
+                <span class="hud-label">03 Showcase</span>
+            </a>
+            <a href="#spotlight" class="hud-dot" aria-label="04 Spotlight">
+                <div class="pip"></div>
+                <span class="hud-label">04 Spotlight</span>
+            </a>
+        </nav>
+
+        <div id="main-content" class="content-section">
+            <!-- ══════════════════════════════════════
+                 INTRO
+                 ══════════════════════════════════════ -->
+            <section class="spacer-section" id="intro">
+                <div class="bg-title" style="left: 25%; top: 45%" aria-hidden="true">Premium</div>
+                <div class="banner-overline special">
+                    <div class="ol"></div>
+                    Spatial Interior Architecture
+                    <div class="ol"></div>
+                </div>
+                <h1>Spaces that<br />Whisper Luxury</h1>
+                <div class="sub-below">
+                    Curating bespoke residential atmospheres · Scroll to enter
+                </div>
+                <div class="scroll-cue">
+                    <div class="cue-line"></div>
+                    <span>Begin journey</span>
+                </div>
+            </section>
+
+            <!-- ══════════════════════════════════════
+                 STAGE 01 — ABOUT
+                 ══════════════════════════════════════ -->
+            <section id="about">
+                <h2
+                    style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); border: 0;">
+                    About Bespoke Interior Studio</h2>
+
+                <div class="char-reveal-section">
+                    <div class="bg-title" style="left: 20%; top: 10%" aria-hidden="true">ABOUT</div>
+                    <div class="bg-title" style="left: 45%; top: 65%" aria-hidden="true">.?????.</div>
+
+                    <div class="banner-overline special">
+                        <div class="ol"></div>
+                        Beyond the Blueprint
+                        <div class="ol"></div>
+                    </div>
+
+                    <div class="char-line special" data-char-reveal>Bespoke</div>
+                    <div class="char-line" data-char-reveal style="color: var(--text)">
+                        Interiors
+                    </div>
+                    <div class="char-sub">
+                        We shape more than structures. Through thoughtful design and careful attention to detail, we
+                        craft spaces that inspire everyday living.
+                    </div>
+                    <a class="btn btn--ghost" style="margin-top: 24px" href="./about.html">Enter the atelier</a>
+                </div>
+
+                <!-- ATELIER PHILOSOPHY -->
+                <div class="parallax-stage layout-a" id="stage1">
+                    <h3
+                        style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); border: 0;">
+                        Atelier Philosophy & Geometry Stages</h3>
+
+                    <div class="parallax-layer" data-z="-300" data-speed="0.2" data-tilt="10" data-rot="1.2">
+                        <div class="bg-title" style="left: 8%; top: 62%" aria-hidden="true">ATELIER</div>
+                    </div>
+                    <div class="parallax-layer" data-z="-140" data-speed="0.45" data-tilt="28" data-rot="3.5">
+                        <div class="card-frame backdrop-img tilt-card" data-hover-tilt data-tilt-max="10"
+                            id="philosophyDisplay">
+                            <div class="card-glare"></div>
+
+                            <!-- Semantic Images with Object-fit fallback styling, LCP optimization -->
+                            <img class="card-inner active" id="phil-light"
+                                src="./assets/images/salon-travertine.webp"
+                                alt="Elegant minimalist interior featuring deep natural window light mapping and raw concrete textures."
+                                style="position: absolute; inset: 0; transition: opacity 0.8s ease, transform 5s cubic-bezier(0.16, 1, 0.3, 1); width: 100%; height: 100%; object-fit: cover;"
+                                fetchpriority="high">
+
+                            <img class="card-inner" id="phil-proportion"
+                                src="./assets/images/millwork-oak-frames.webp"
+                                alt="Balanced internal architectural frames and custom warm oak millwork partitions."
+                                style="position: absolute; inset: 0; opacity: 0; transition: opacity 0.8s ease, transform 5s cubic-bezier(0.16, 1, 0.3, 1); width: 100%; height: 100%; object-fit: cover;"
+                                loading="lazy" decoding="async">
+
+                            <img class="card-inner" id="phil-aesthetics"
+                                src="./assets/images/living-marble-light.webp"
+                                alt="Sculptural living area detailed with natural marble highlights and warm concealed lighting."
+                                style="position: absolute; inset: 0; opacity: 0; transition: opacity 0.8s ease, transform 5s cubic-bezier(0.16, 1, 0.3, 1); width: 100%; height: 100%; object-fit: cover;"
+                                loading="lazy" decoding="async">
+                        </div>
+                    </div>
+
+                    <div class="parallax-layer" data-z="120" data-speed="1.7" data-tilt="85" data-rot="11">
+                        <div class="card-frame accent-img tilt-card" data-hover-tilt data-tilt-max="20"
+                            style="border-color: rgba(201, 169, 110, 0.15)">
+                            <div class="card-glare"></div>
+                            <img class="card-inner"
+                                src="./assets/images/detail-woven-fabric.webp"
+                                alt="Accent texture closeup displaying fine metal frames and premium woven fabrics."
+                                style="width: 100%; height: 100%; object-fit: cover;" loading="lazy" decoding="async">
+                        </div>
+                    </div>
+                    <div class="parallax-layer" data-z="60" data-speed="1.5" data-tilt="55" data-rot="5">
+                        <div class="metric-badge" style="left: 12%; bottom: 18%">
+                            <div class="metric-num">06</div>
+                            <div class="metric-label">Stages</div>
+                        </div>
+                    </div>
+                    <div class="parallax-layer" data-z="0" data-speed="1.0" data-tilt="42" data-rot="5.5">
+                        <div class="editorial-panel tilt-card" data-hover-tilt data-tilt-max="12">
+                            <div class="card-glare"></div>
+
+                            <div class="panel-text-wrapper">
+                                <!-- Step 1 -->
+                                <div class="panel-content active" id="text-phil-light">
+                                    <div class="meta special">
+                                        <span>Stage 01</span>
+                                        <div class="meta-line"></div>
+                                        <span>Our Foundation</span>
+                                    </div>
+                                    <h3>Elegant Scale</h3>
+                                    <p>
+                                        We do not begin with styling; we begin with the volume of
+                                        space. By analyzing raw natural light patterns and spatial
+                                        thresholds, we define baseline structural ratios.
+                                    </p>
+                                    <div class="tag-row" style="margin-top: 1.2rem">
+                                        <span class="tag">Light-Mapping</span><span class="tag">Proportion</span><span
+                                            class="tag">Aesthetics</span>
+                                    </div>
+                                </div>
+
+                                <!-- Step 2 -->
+                                <div class="panel-content" id="text-phil-proportion">
+                                    <div class="meta special">
+                                        <span>Stage 02</span>
+                                        <div class="meta-line"></div>
+                                        <span>Volumetric Integrity</span>
+                                    </div>
+                                    <h3>Balanced Geometry</h3>
+                                    <p>
+                                        Every internal frame is mapped to preserve light
+                                        distribution. We balance physical structures against
+                                        natural horizons, aligning your field of view with custom
+                                        layout compositions.
+                                    </p>
+                                    <div class="tag-row" style="margin-top: 1.2rem">
+                                        <span class="tag">Geometry</span><span class="tag">Millwork</span><span
+                                            class="tag">Horizons</span>
+                                    </div>
+                                </div>
+
+                                <!-- Step 3 -->
+                                <div class="panel-content" id="text-phil-aesthetics">
+                                    <div class="meta special">
+                                        <span>Stage 03</span>
+                                        <div class="meta-line"></div>
+                                        <span>Sculptural Harmony</span>
+                                    </div>
+                                    <h3>Artisan Precision</h3>
+                                    <p>
+                                        Every detail is integrated directly into the layout. By
+                                        specifying bespoke textures and seamless functional
+                                        recesses, we craft rooms that act as balanced, sensory
+                                        sanctuaries.
+                                    </p>
+                                    <div class="tag-row" style="margin-top: 1.2rem">
+                                        <span class="tag">Bespoke</span><span class="tag">Artistic</span><span
+                                            class="tag">Details</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Accessible ARIA Tablist Chips -->
+                            <div class="tactile-palette" style="margin-top: 1.5rem" role="tablist"
+                                aria-label="Atelier Philosophy Stage Selector">
+                                <button class="tactile-chip active" role="tab" aria-selected="true"
+                                    aria-controls="text-phil-light" data-target-phil="phil-light" type="button">STAGE
+                                    01</button>
+                                <button class="tactile-chip" role="tab" aria-selected="false"
+                                    aria-controls="text-phil-proportion" data-target-phil="phil-proportion"
+                                    type="button">STAGE 02</button>
+                                <button class="tactile-chip" role="tab" aria-selected="false"
+                                    aria-controls="text-phil-aesthetics" data-target-phil="phil-aesthetics"
+                                    type="button">STAGE 03</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- STAGE 02 — MATERIALS (INTERACTIVE TEXTURE WORKSTATION) -->
+                <div class="parallax-stage layout-b" id="stage2">
+                    <h3
+                        style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); border: 0;">
+                        Sensory Material Selection</h3>
+
+                    <div class="parallax-layer" data-z="-280" data-speed="0.22" data-tilt="11" data-rot="1.4">
+                        <div class="bg-title" style="right: 5%; top: 68%" aria-hidden="true">MATERIAL</div>
+                    </div>
+                    <div class="parallax-layer" data-z="-130" data-speed="0.5" data-tilt="30" data-rot="3.8">
+                        <div class="card-frame backdrop-img tilt-card" data-hover-tilt data-tilt-max="8"
+                            id="materialDisplay">
+                            <div class="card-glare"></div>
+
+                            <!-- Semantic Image Palettes -->
+                            <img class="card-inner active" id="tex-travertine"
+                                src="./assets/images/salon-travertine.webp"
+                                alt="Honed organic travertine limestone panels highlighting subtle natural pits."
+                                style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover;"
+                                loading="lazy" decoding="async">
+
+                            <img class="card-inner" id="tex-bronze"
+                                src="./assets/images/detail-bronze-stone.webp"
+                                alt="Architectural smoked dark bronze surfaces highlighting tactile metallic finishes."
+                                style="position: absolute; inset: 0; opacity: 0; width: 100%; height: 100%; object-fit: cover;"
+                                loading="lazy" decoding="async">
+
+                            <img class="card-inner" id="tex-walnut"
+                                src="./assets/images/workspace-steel-partitions.webp"
+                                alt="Rich biophilic grain structure of premium dark American walnut panels."
+                                style="position: absolute; inset: 0; opacity: 0; width: 100%; height: 100%; object-fit: cover;"
+                                loading="lazy" decoding="async">
+                        </div>
+                    </div>
+                    <div class="parallax-layer" data-z="110" data-speed="1.6" data-tilt="80" data-rot="10">
+                        <div class="card-frame accent-img tilt-card" data-hover-tilt data-tilt-max="20">
+                            <div class="card-glare"></div>
+                            <img class="card-inner"
+                                src="./assets/images/detail-bronze-stone.webp"
+                                alt="Textural detail of raw limestone accent wall."
+                                style="width: 100%; height: 100%; object-fit: cover;" loading="lazy" decoding="async">
+                        </div>
+                    </div>
+                    <div class="parallax-layer" data-z="0" data-speed="1.0" data-tilt="45" data-rot="6">
+                        <div class="editorial-panel tilt-card" data-hover-tilt data-tilt-max="12">
+                            <div class="card-glare"></div>
+
+                            <div class="panel-text-wrapper">
+                                <!-- Step 4 -->
+                                <div class="panel-content active" id="text-tex-travertine">
+                                    <div class="meta special">
+                                        <span>Stage 04</span>
+                                        <div class="meta-line"></div>
+                                        <span>Tactile Integrity</span>
+                                    </div>
+                                    <h3>Sensory Tactile Palette</h3>
+                                    <p>
+                                        Every structural selection acts as a material cue. Hover
+                                        over our active structural mediums below to preview
+                                        spatial translations inside our project framework.
+                                    </p>
+                                    <div class="tag-row" style="margin-top: 1.2rem">
+                                        <span class="tag">Travertine</span><span class="tag">Raw Plaster</span><span
+                                            class="tag">Bronze</span>
+                                    </div>
+                                </div>
+
+                                <!-- Step 5 -->
+                                <div class="panel-content" id="text-tex-bronze">
+                                    <div class="meta special">
+                                        <span>Stage 05</span>
+                                        <div class="meta-line"></div>
+                                        <span>Metallic Depth</span>
+                                    </div>
+                                    <h3>Smoked Bronze Highlights</h3>
+                                    <p>
+                                        Custom hardware metals introduce structured visual weight.
+                                        Using deep bronze details, we balance highlight patterns
+                                        against organic travertine partitions.
+                                    </p>
+                                    <div class="tag-row" style="margin-top: 1.2rem">
+                                        <span class="tag">Smoked Bronze</span><span class="tag">Accents</span><span
+                                            class="tag">Contrast</span>
+                                    </div>
+                                </div>
+
+                                <!-- Step 6 -->
+                                <div class="panel-content" id="text-tex-walnut">
+                                    <div class="meta special">
+                                        <span>Stage 06</span>
+                                        <div class="meta-line"></div>
+                                        <span>Biophilic Textures</span>
+                                    </div>
+                                    <h3>Solid Raw Walnut panels</h3>
+                                    <p>
+                                        Hand-finished hardwood elements define comfortable spatial
+                                        layouts. By using warm natural textures, we establish
+                                        solid baseline planes that frame our internal
+                                        compositions.
+                                    </p>
+                                    <div class="tag-row" style="margin-top: 1.2rem">
+                                        <span class="tag">Raw Walnut</span><span class="tag">Hardwood</span><span
+                                            class="tag">Warmth</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Accessible ARIA Tablist Material Selector -->
+                            <div class="tactile-palette" style="margin-top: 1.5rem" role="tablist"
+                                aria-label="Material Tactile Palette Selector">
+                                <button class="tactile-chip active" role="tab" aria-selected="true"
+                                    aria-controls="text-tex-travertine" data-target-tex="tex-travertine"
+                                    type="button">STAGE 04</button>
+                                <button class="tactile-chip" role="tab" aria-selected="false"
+                                    aria-controls="text-tex-bronze" data-target-tex="tex-bronze" type="button">STAGE
+                                    05</button>
+                                <button class="tactile-chip" role="tab" aria-selected="false"
+                                    aria-controls="text-tex-walnut" data-target-tex="tex-walnut" type="button">STAGE
+                                    06</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- SENSORY PHILOSOPHY -->
+                <div class="text-reveal-section" id="text-reveal-1">
+                    <div class="banner-overline special">
+                        <div class="ol"></div>
+                        Sensory Principles
+                        <div class="ol"></div>
+                    </div>
+                    <div class="reveal-heading" data-reveal-text>
+                        An interior is not a collection of static objects, but an
+                        interactive sanctuary that responds directly to the human soul.
+                    </div>
+                    <p class="reveal-below">
+                        Every textile selection carries a sensory promise. By balancing
+                        the warmth of certified walnut millwork against cool,
+                        hand-polished limestone, we cultivate enduring environments that
+                        offer tranquility before the conscious mind intervenes.
+                    </p>
+                </div>
+            </section>
+
+            <!-- ══════════════════════════════════════
+                 STAGE 03 — SERVICES
+                 ══════════════════════════════════════ -->
+            <section id="services">
+                <h2
+                    style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); border: 0;">
+                    Our Architectural & Interior Services</h2>
+
+                <div class="char-reveal-section">
+                    <div class="bg-title" style="left: 20%; top: 10%" aria-hidden="true">SERVICES</div>
+
+                    <div class="banner-overline special">
+                        <div class="ol"></div>
+                        Concept Development
+                        <div class="ol"></div>
+                    </div>
+
+                    <div class="char-line special" data-char-reveal>WE</div>
+                    <div class="char-line" data-char-reveal style="color: var(--text)">
+                        Promised
+                    </div>
+                    <div class="char-sub">
+                        interiors that feel personal and purposeful, blending aesthetics, comfort, and function to
+                        create spaces that truly reflect your lifestyle.
+                    </div>
+                    <a class="btn btn--ghost" style="margin-top: 24px" href="./services.html">Explore the practice</a>
+                </div>
+
+            </section>
+
+            <!-- ══════════════════════════════════════
+                 STAGE 04 — SHOWCASE
+                 ══════════════════════════════════════ -->
+            <section id="showcase">
+                <h2
+                    style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); border: 0;">
+                    Selected Architectural Projects</h2>
+
+                <div class="char-reveal-section">
+                    <div class="bg-title" style="left: 20%; top: 10%" aria-hidden="true">Showcase</div>
+
+                    <div class="banner-overline special">
+                        <div class="ol"></div>
+                        Selected Works
+                        <div class="ol"></div>
+                    </div>
+
+                    <div class="char-line special" data-char-reveal>Our</div>
+                    <div class="char-line" data-char-reveal style="color: var(--text)">
+                        Products
+                    </div>
+                    <div class="char-sub">
+                        reflect a curated selection of spaces where design clarity, functionality, and refined
+                        aesthetics come together to create meaningful environments.
+                    </div>
+                    <a class="btn btn--ghost" style="margin-top: 24px" href="./projects.html">View the archive</a>
+                </div>
+
+                <div class="horizontal-scroll-section" id="h-scroll">
+                    <div class="hs-sticky">
+                        <div class="hs-track" id="hsTrack" role="region" aria-label="Visual Project Showcase Grid">
+                            <div class="hs-card">
+                                <img class="hs-img"
+                                    src="./assets/images/salon-travertine.webp"
+                                    alt="Symmetric luxury living room highlighted by monolithic travertine fireplace block."
+                                    style="width: 100%; height: 100%; object-fit: cover;" loading="lazy"
+                                    decoding="async">
+                                <div class="hs-overlay">
+                                    <div class="hs-num">01</div>
+                                    <span class="special">Residential</span>
+                                    <h3>The Monolithic Residence</h3>
+                                </div>
+                            </div>
+                            <div class="hs-card">
+                                <img class="hs-img"
+                                    src="./assets/images/workspace-steel-partitions.webp"
+                                    alt="Minimalist design workspace with floor-to-ceiling modern steel partitions."
+                                    style="width: 100%; height: 100%; object-fit: cover;" loading="lazy"
+                                    decoding="async">
+                                <div class="hs-overlay">
+                                    <div class="hs-num">02</div>
+                                    <span class="special">Commercial Workspace</span>
+                                    <h3>Atelier of Creative Light</h3>
+                                </div>
+                            </div>
+                            <div class="hs-card">
+                                <img class="hs-img"
+                                    src="./assets/images/penthouse-stone-silk.webp"
+                                    alt="Luxury penthouse dining room combining natural stone flooring and silk wallpaper panels."
+                                    style="width: 100%; height: 100%; object-fit: cover;" loading="lazy"
+                                    decoding="async">
+                                <div class="hs-overlay">
+                                    <div class="hs-num">03</div>
+                                    <span class="special">Luxury Living</span>
+                                    <h3>The Stone & Silk Penthouse</h3>
+                                </div>
+                            </div>
+                            <div class="hs-card">
+                                <img class="hs-img"
+                                    src="./assets/images/lounge-limestone-neutral.webp"
+                                    alt="Quiet relaxation lounge featuring neutral limestone blocks and bespoke seating."
+                                    style="width: 100%; height: 100%; object-fit: cover;" loading="lazy"
+                                    decoding="async">
+                                <div class="hs-overlay">
+                                    <div class="hs-num">04</div>
+                                    <span class="special">Wellness Sanctuary</span>
+                                    <h3>Symmetric Lounge</h3>
+                                </div>
+                            </div>
+                            <div class="hs-card">
+                                <img class="hs-img"
+                                    src="./assets/images/villa-timber-daylight.webp"
+                                    alt="Sunlight‑flooded coastal villa open patio merging inside timber flooring with natural surroundings."
+                                    style="width: 100%; height: 100%; object-fit: cover;" loading="lazy"
+                                    decoding="async">
+                                <div class="hs-overlay">
+                                    <div class="hs-num">05</div>
+                                    <span>Coastal Villa</span>
+                                    <h3>The Minimalist Sand Retreat</h3>
+                                </div>
+                            </div>
+                            <div class="hs-card">
+                                <img class="hs-img"
+                                    src="./assets/images/suite-oak-concealed-light.webp"
+                                    alt="Bespoke luxury bedroom utilizing solid oak framework and concealed evening lights."
+                                    style="width: 100%; height: 100%; object-fit: cover;" loading="lazy"
+                                    decoding="async">
+                                <div class="hs-overlay">
+                                    <div class="hs-num">06</div>
+                                    <span>Private Suite</span>
+                                    <h3>The Raw Oak Bedchamber</h3>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ATELIER STATS -->
+            <div class="stats-bar" id="statsBar">
+                <div class="stat-cell">
+                    <div class="stat-num special" data-count="124">124</div>
+                    <div class="stat-label">Projects Handcrafted</div>
+                </div>
+                <div class="stat-cell">
+                    <div class="stat-num special" data-count="28">28</div>
+                    <div class="stat-label">International Accolades</div>
+                </div>
+                <div class="stat-cell">
+                    <div class="stat-num special" data-count="15">15</div>
+                    <div class="stat-label">Years of Atelier Artistry</div>
+                </div>
+                <div class="stat-cell">
+                    <div class="stat-num special" data-count="100">100</div>
+                    <div class="stat-label">Bespoke Execution %</div>
+                </div>
+            </div>
+
+            <!-- ══════════════════════════════════════
+                 THE SPOTLIGHT
+                 ══════════════════════════════════════ -->
+            <section class="spotlight-section" id="spotlight">
+                <h2
+                    style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); border: 0;">
+                    Interactive Design Spotlight Curation</h2>
+
+                <div class="spotlight-wrapper">
+                    <!-- The image that gets revealed by the mask -->
+                    <div class="spotlight-image"></div>
+                    <!-- The mask that follows the cursor -->
+                    <div class="spotlight-mask" id="spotlightMask" aria-hidden="true"></div>
+                    <!-- Always visible CTA content -->
+                    <div class="spotlight-cta">
+                        <div class="cta-headline">Begin Your<br />Transformation</div>
+                        <p class="cta-sub">
+                            A complimentary design discovery session awaits
+                        </p>
+                        <div class="cta-features">
+                            <div class="cta-feature">
+                                <svg class="feat-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="1.5" aria-hidden="true">
+                                    <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" />
+                                </svg>
+                                <span>3D Renderings</span>
+                            </div>
+                            <div class="cta-feature">
+                                <svg class="feat-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="1.5" aria-hidden="true">
+                                    <rect x="3" y="3" width="18" height="18" rx="2" />
+                                    <line x1="9" y1="9" x2="15" y2="15" />
+                                    <line x1="15" y1="9" x2="9" y2="15" />
+                                </svg>
+                                <span>Bespoke Materials</span>
+                            </div>
+                            <div class="cta-feature">
+                                <svg class="feat-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="1.5" aria-hidden="true">
+                                    <circle cx="12" cy="12" r="10" />
+                                    <path d="M12 6v6l4 2" />
+                                </svg>
+                                <span>On‑Time Delivery</span>
+                            </div>
+                        </div>
+                        <a href="./contact.html" class="cta-button">Schedule Consultation</a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- OUTRO -->
+            <section class="spacer-section" style="border-top: 1px solid var(--border)">
+                <div class="bg-title" style="left: 20%; top: 60%" aria-hidden="true">Thank You</div>
+                <div class="sub">Your Spatial Journey Complete</div>
+
+                <h2 style="color: var(--accent)">Elegance<br />Fully Realized</h2>
+                    <div class="sub-below">
+                        Atelier Bespoke Interior · Designing from our studio to your home
+                    </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <div class="sf-top">
+            <div class="sf-brand-col">
+                <a class="sf-brand" href="./index.html">Bespoke Interior</a>
+                <p class="sf-tagline">
+                    Residential interior architecture, quietly composed in Paris and
+                    realised across eighteen countries.
+                </p>
+                <a class="sf-invite" href="./contact.html">Begin a project <span aria-hidden="true">→</span></a>
+            </div>
+            <nav class="sf-col" aria-label="Studio">
+                <h2 class="sf-heading">Studio</h2>
+                <a href="./about.html">About the atelier</a>
+                <a href="./team.html">Team</a>
+                <a href="./journal.html">Journal</a>
+                <a href="./contact.html">Contact</a>
+                <a href="https://github.com/jawadiftikhar-dev/bespoke-interior" target="_blank" rel="noopener noreferrer">Download free template</a>
+            </nav>
+            <nav class="sf-col" aria-label="Practice">
+                <h2 class="sf-heading">Practice</h2>
+                <a href="./services.html">Services</a>
+                <a href="./projects.html">Projects</a>
+                <a href="./pricing.html">Investment</a>
+                <a href="./faq.html">FAQ</a>
+            </nav>
+            <div class="sf-col">
+                <h2 class="sf-heading">Atelier</h2>
+                <address class="sf-address">
+                    14 Rue de la Lumière<br />
+                    75008 Paris, France
+                </address>
+                <a href="mailto:contact@bespoke.com">contact@bespoke.com</a>
+                <a href="tel:+33142000000">+33 1 42 00 00 00</a>
+                <!-- Replace # with live profile URLs when available -->
+                <div class="sf-socials">
+                    <a href="#" aria-label="Instagram">IG</a>
+                    <a href="#" aria-label="LinkedIn">IN</a>
+                    <a href="#" aria-label="Pinterest">PT</a>
+                    <a href="#" aria-label="Behance">BĒ</a>
+                </div>
+            </div>
+        </div>
+        <div class="sf-bottom">
+            <span>© <span id="footerYear">2026</span> Bespoke Interior</span>
+            <nav class="sf-legal" aria-label="Legal">
+                <a href="./privacy.html">Privacy</a>
+                <a href="./terms.html">Terms</a>
+                <a href="./cookies.html">Cookies</a>
+            </nav>
+            <span class="sf-credit">
+                Built by <a href="https://www.jawadiftikhar.com" target="_blank" rel="noopener noreferrer">Jawad Iftikhar</a>
+                · <a href="https://github.com/jawadiftikhar-dev/bespoke-interior" target="_blank" rel="noopener noreferrer">Source on GitHub</a>
+            </span>
+        </div>
+    </footer>
+
+    <!-- ══════════════════════════════════════════════════════════════
+     JAVASCRIPT ENGINE
+     ══════════════════════════════════════════════════════════════ -->
+    <script src="./scripts/core.js"></script>
+    <script src="./scripts/reveals.js"></script>
+    <script src="./scripts/interactive.js"></script>
+    <script src="./scripts/init.js"></script>
+    <script src="./scripts/site.js"></script>
+
+</body>
+
+</html>

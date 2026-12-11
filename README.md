@@ -2,21 +2,21 @@
 
 **A free luxury interior-design website template** built with plain HTML, CSS, and vanilla JavaScript. Twenty-three responsive pages, self-hosted open-source fonts and images, SEO-ready markup, and zero dependencies or build steps.
 
-[**Live demo**](https://jawadiftikhar-dev.github.io/bespoke-interior/) · [**Download / clone**](https://github.com/jawadiftikhar-dev/bespoke-interior)
+[**Live demo**](https://jawadiftikhar-dev.github.io/bespoke-interior/) · [**Download / clone on GitHub**](https://github.com/jawadiftikhar-dev/bespoke-interior)
 
 ![Bespoke Interior template preview](assets/images/salon-travertine.webp)
 
 ## Highlights
 
 - **23 pages**: home, about, services, projects (6 case studies), team, journal (3 essays), pricing, FAQ, contact, 404, thank-you, privacy, terms, cookies
-- **Fully responsive** from 360px phones to 1920px displays, with fluid type and spacing tokens
-- **Accessible**: skip links, landmarks, visible focus states, native `<details>` FAQ, keyboard-operable navigation, reduced-motion support, WCAG AA contrast
+- **Fully responsive** from 360px phones to 1920px displays with fluid tokens and breakpoints for every section
+- **Accessible**: skip links, landmarks, visible focus states, native `<details>` FAQ, keyboard navigation, reduced-motion support, WCAG AA contrast
 - **SEO-ready**: unique titles and descriptions, canonical URLs, Open Graph and Twitter cards, structured data (ProfessionalService, FAQPage, BreadcrumbList, BlogPosting), `sitemap.xml`, `robots.txt`, web manifest
 - **Fast**: no frameworks, no remote images or fonts, lazy-loaded imagery, `font-display: swap`, hero images at high fetch priority
-- **Self-hosted assets**: 25 images in `assets/images/`, Cormorant Garamond and Manrope in `assets/fonts/`
+- **Self-hosted assets**: 25 Unsplash photographs in `assets/images/`, Cormorant Garamond and Manrope in `assets/fonts/`
 - **Pure static**: deploy anywhere that serves files
 
-## Run locally
+## Download & run
 
 ```bash
 git clone https://github.com/jawadiftikhar-dev/bespoke-interior.git
@@ -24,7 +24,7 @@ cd bespoke-interior
 python -m http.server 8080
 ```
 
-Open <http://localhost:8080>. Any static server works.
+Open <http://localhost:8080>. Any static server works; no installation step.
 
 ## Customise
 
@@ -33,7 +33,7 @@ Open <http://localhost:8080>. Any static server works.
 - **Fonts**: swap the `@font-face` blocks and the `--font-serif` / `--font-sans` tokens.
 - **Images**: replace files in `assets/images/` (keep the names, or update the paths).
 - **Forms**: `scripts/forms.js` is a front-end demo. Point `data-redirect` or the submit handler at your form service.
-- **Domain**: replace `https://jawadiftikhar-dev.github.io/bespoke-interior` in the canonical tags, JSON-LD, and `sitemap.xml` with your own.
+- **Domain**: canonical URLs, Open Graph URLs, JSON-LD, and `sitemap.xml` currently use `https://jawadiftikhar-dev.github.io/bespoke-interior`. Replace it with your own before launch.
 - **Social links** are placeholders (`href="#"`).
 
 ## Structure
@@ -54,7 +54,7 @@ Open <http://localhost:8080>. Any static server works.
 
 ## Deploy
 
-The site is live on **GitHub Pages** from the `main` branch. Fork this repository, enable Pages under **Settings → Pages**, and your copy is online at `https://<user>.github.io/<repo>/`. Any static host (Netlify, Vercel, Cloudflare Pages, a plain server) works too.
+This template is published with **GitHub Pages** from the `main` branch. Fork the repository, enable Pages under **Settings → Pages**, and your copy appears at `https://<user>.github.io/<repo>/`. Netlify, Vercel, Cloudflare Pages, or a plain server work equally well.
 
 ## Credits & licenses
 

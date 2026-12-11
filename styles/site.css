@@ -1217,6 +1217,11 @@ summary::-webkit-details-marker {
     height: 320px;
 }
 
+/* Testimonials re-homed inside a folio keep the folio's own padding */
+.folio .testimonials-grid {
+    padding: 0;
+}
+
 /* ═══════════════════════════════════════════════════════════════
    LAYER 65 — QUOTE & CTA BANDS
    ═══════════════════════════════════════════════════════════════ */

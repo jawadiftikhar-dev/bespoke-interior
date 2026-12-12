@@ -309,6 +309,15 @@ summary::-webkit-details-marker {
     text-decoration: none;
 }
 
+.sf-mark {
+    display: block;
+    width: 56px;
+    height: 56px;
+    margin-bottom: var(--sp-10);
+    border: 1px solid var(--border);
+    object-fit: cover;
+}
+
 .sf-brand:hover {
     color: var(--text);
 }

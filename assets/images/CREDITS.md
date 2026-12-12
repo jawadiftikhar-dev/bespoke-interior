@@ -1,25 +1,18 @@
 # Image credits
 
-All photographs are from Unsplash (https://unsplash.com) and are used under the
-Unsplash License: https://unsplash.com/license
+## Interiors & brand imagery
 
-Local files in this folder are optimised WebP copies, named by their role in the
-site. Original source IDs (https://images.unsplash.com/photo-<id>):
+Every interior photograph in this folder was generated for Bespoke Interior
+with **Recraft V4.1 Flash V2** (via OpenRouter) by the project owner. They are
+original AI-generated works owned by this website and its author - see
+`../ASSET-LICENSES.md`. No stock photography is used for the interiors.
 
-- workspace-steel-partitions ....... photo-1486406146926-c627a92ad1ab
-- suite-oak-concealed-light ....... photo-1506905925346-21bda4d32df4
-- detail-woven-fabric ............ photo-1507652313519-d4e9174996dd
-- lounge-limestone-neutral ....... photo-1513694203232-719a280e022f
-- detail-bronze-stone ............ photo-1545558014-8692077e9b5c
-- penthouse-stone-silk ........... photo-1564507592333-c60657eea523
-- lighting-indirect-warm ......... photo-1586023492125-27b2c045efd7
-- lounge-woven-textiles .......... photo-1600210492493-0946911123ea
-- joinery-walnut-shelves ......... photo-1600566753086-00f18fb6b3ea
-- villa-timber-daylight .......... photo-1600566753190-17f0baa2a6c3
-- millwork-oak-frames ............ photo-1600573472591-ee6b68d14c68
-- residence-open-plan ........... photo-1600585153490-76fb20a32601
-- salon-travertine .............. photo-1600585154340-be6161a56a0c
-- living-marble-light ........... photo-1600607687920-4e2a09cf159d
+## Photography (people)
+
+The team portraits and testimonial avatars are from Unsplash
+(https://unsplash.com) under the Unsplash License:
+https://unsplash.com/license
+
 - portrait-elara-voss ........... photo-1573497019236-17f8177b81e8
 - portrait-marcus-hale .......... photo-1560250097-0b93528c311a
 - portrait-sora-miyake .......... photo-1508214751196-bcfd4ca60f91

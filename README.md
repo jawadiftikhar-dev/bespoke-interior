@@ -13,7 +13,7 @@
 - **Accessible**: skip links, landmarks, visible focus states, native `<details>` FAQ, keyboard navigation, reduced-motion support, WCAG AA contrast
 - **SEO-ready**: unique titles and descriptions, canonical URLs, Open Graph and Twitter cards, structured data (ProfessionalService, FAQPage, BreadcrumbList, BlogPosting), `sitemap.xml`, `robots.txt`, web manifest
 - **Fast**: no frameworks, no remote images or fonts, lazy-loaded imagery, `font-display: swap`, hero images at high fetch priority
-- **Self-hosted assets**: 25 Unsplash photographs in `assets/images/`, Cormorant Garamond and Manrope in `assets/fonts/`
+- **Self-hosted assets**: AI-generated interior photography and brand marks (Recraft V4.1 Flash V2), portrait photography from Unsplash, Cormorant Garamond and Manrope in `assets/fonts/`
 - **Pure static**: deploy anywhere that serves files
 
 ## Download & run
@@ -31,7 +31,7 @@ Open <http://localhost:8080>. Any static server works; no installation step.
 - **Design tokens** live in `styles/design-system.css` (colour, type scale, spacing, shadows, motion). Change a token and the whole site follows.
 - **Content** is plain HTML in each page.
 - **Fonts**: swap the `@font-face` blocks and the `--font-serif` / `--font-sans` tokens.
-- **Images**: replace files in `assets/images/` (keep the names, or update the paths).
+- **Images**: replace files in `assets/images/` (keep the names, or update the paths). The brand mark lives in `assets/brand/` with PNG icons in `assets/icons/`.
 - **Forms**: `scripts/forms.js` is a front-end demo. Point `data-redirect` or the submit handler at your form service.
 - **Domain**: canonical URLs, Open Graph URLs, JSON-LD, and `sitemap.xml` currently use `https://jawadiftikhar-dev.github.io/bespoke-interior`. Replace it with your own before launch.
 - **Social links** are placeholders (`href="#"`).
@@ -59,8 +59,11 @@ This template is published with **GitHub Pages** from the `main` branch. Fork th
 ## Credits & licenses
 
 - **Design & code**: [Jawad Iftikhar](https://www.jawadiftikhar.com) · MIT License (see `LICENSE`)
+- **Interior imagery & brand identity**: original AI-generated artwork, © 2026 Jawad Iftikhar / Bespoke Interior (see `ASSET-LICENSES.md`)
 - **Fonts**: Cormorant Garamond and Manrope, SIL Open Font License 1.1 (Google Fonts)
-- **Photography**: [Unsplash](https://unsplash.com/license) contributors, used under the Unsplash License. Files are local copies in `assets/images/`.
+- **Portrait photography**: [Unsplash](https://unsplash.com/license) contributors, used under the Unsplash License
+
+The atelier is based in Islamabad, Pakistan; the contact details on the site are the studio's.
 
 ## Want a fully custom website?
 

@@ -19,11 +19,12 @@ the MIT license that applies to the code (see `LICENSE`).
 Cormorant Garamond and Manrope are licensed under the **SIL Open Font License
 1.1**. The license texts are stored in `assets/fonts/`.
 
-## Photography (people)
+## Photography (people, interiors & brand marks)
 
-The team portraits and testimonial avatars in `assets/images/` are from
-**Unsplash**, used under the [Unsplash License](https://unsplash.com/license).
-Source photo IDs are listed in `assets/images/CREDITS.md`.
+All photographs, portraits, avatars and brand marks in `assets/` were generated
+for this project with **Recraft V4.1 Flash V2** through OpenRouter, on the
+account of the project owner. They are original AI-generated works - see above.
+No stock photography is included.
 
 ## Favicon
 

@@ -13,7 +13,7 @@
 - **Accessible**: skip links, landmarks, visible focus states, native `<details>` FAQ, keyboard navigation, reduced-motion support, WCAG AA contrast
 - **SEO-ready**: unique titles and descriptions, canonical URLs, Open Graph and Twitter cards, structured data (ProfessionalService, FAQPage, BreadcrumbList, BlogPosting), `sitemap.xml`, `robots.txt`, web manifest
 - **Fast**: no frameworks, no remote images or fonts, lazy-loaded imagery, `font-display: swap`, hero images at high fetch priority
-- **Self-hosted assets**: AI-generated interior photography and brand marks (Recraft V4.1 Flash V2), portrait photography from Unsplash, Cormorant Garamond and Manrope in `assets/fonts/`
+- **Self-hosted assets**: AI-generated interior photography, team portraits, avatars and brand marks (Recraft V4.1 Flash V2), Cormorant Garamond and Manrope in `assets/fonts/`
 - **Pure static**: deploy anywhere that serves files
 
 ## Download & run
@@ -59,9 +59,8 @@ This template is published with **GitHub Pages** from the `main` branch. Fork th
 ## Credits & licenses
 
 - **Design & code**: [Jawad Iftikhar](https://www.jawadiftikhar.com) · MIT License (see `LICENSE`)
-- **Interior imagery & brand identity**: original AI-generated artwork, © 2026 Jawad Iftikhar / Bespoke Interior (see `ASSET-LICENSES.md`)
+- **All imagery & brand identity**: original AI-generated artwork, © 2026 Jawad Iftikhar / Bespoke Interior (see `ASSET-LICENSES.md`)
 - **Fonts**: Cormorant Garamond and Manrope, SIL Open Font License 1.1 (Google Fonts)
-- **Portrait photography**: [Unsplash](https://unsplash.com/license) contributors, used under the Unsplash License
 
 The atelier is based in Islamabad, Pakistan; the contact details on the site are the studio's.
 

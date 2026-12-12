@@ -1,18 +1,23 @@
 # Asset licenses
 
-## Generated imagery & brand marks
+## Generated imagery
 
 **Copyright © 2026 Jawad Iftikhar / Bespoke Interior. All rights reserved.**
 
-The interior photography in `assets/images/`, the logo options and mark in
-`assets/brand/`, and the PNG icons in `assets/icons/` were generated for this
-project with **Recraft V4.1 Flash V2** through OpenRouter, on the account of the
-project owner.
+The interior photography, team portraits and testimonial avatars in
+`assets/images/` were generated for this project with **Recraft V4.1 Flash V2**
+through OpenRouter, on the account of the project owner.
 
 These works belong to this website and to its owner, Jawad Iftikhar. They are
 included with the template for use in projects built from it; they may not be
 resold or redistributed as standalone stock imagery. They are **not** covered by
 the MIT license that applies to the code (see `LICENSE`).
+
+## Brand identity
+
+The monogram mark (`assets/brand/logo-500.png`) is a typographic "B" set in
+Cormorant Garamond on a champagne field, drawn for this project by the author.
+It belongs to Bespoke Interior / Jawad Iftikhar.
 
 ## Fonts
 
@@ -29,4 +34,4 @@ No stock photography is included.
 ## Icons
 
 `assets/brand/logo-500.png` and the PNG icons in `assets/icons/` are derived
-from the generated brand mark (see above) and carry the same ownership.
+from the monogram brand mark (see above) and carry the same ownership.

@@ -26,7 +26,7 @@ for this project with **Recraft V4.1 Flash V2** through OpenRouter, on the
 account of the project owner. They are original AI-generated works - see above.
 No stock photography is included.
 
-## Favicon
+## Icons
 
-`assets/favicon.svg` is an original vector mark drawn for this project by the
-author.
+`assets/brand/logo-500.png` and the PNG icons in `assets/icons/` are derived
+from the generated brand mark (see above) and carry the same ownership.

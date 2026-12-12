@@ -56,12 +56,13 @@ Open <http://localhost:8080>. Any static server works; no installation step.
 
 This template is published with **GitHub Pages** from the `main` branch. Fork the repository, enable Pages under **Settings → Pages**, and your copy appears at `https://<user>.github.io/<repo>/`. Netlify, Vercel, Cloudflare Pages, or a plain server work equally well.
 
-## Credits & licenses
+## License
 
-- **Design & code**: [Jawad Iftikhar](https://www.jawadiftikhar.com) · MIT License (see `LICENSE`)
-- **Imagery**: original artwork created by Jawad Iftikhar for Bespoke Interior, © 2026 Jawad Iftikhar / Bespoke Interior (see `ASSET-LICENSES.md`)
-- **Brand identity**: custom serif monogram by Jawad Iftikhar, also © 2026 Jawad Iftikhar / Bespoke Interior
-- **Fonts**: Cormorant Garamond and Manrope, SIL Open Font License 1.1 (Google Fonts)
+Designed and built by [Jawad Iftikhar](https://www.jawadiftikhar.com).
+
+- **Code** - MIT License. See [`LICENSE`](LICENSE).
+- **Imagery, brand identity and icons** - © 2026 Jawad Iftikhar / Bespoke Interior. All rights reserved. See [`ASSET-LICENSES.md`](ASSET-LICENSES.md).
+- **Fonts** - Cormorant Garamond and Manrope, SIL Open Font License 1.1 (Google Fonts).
 
 The atelier is based in Islamabad, Pakistan; the contact details on the site are the studio's.
 
